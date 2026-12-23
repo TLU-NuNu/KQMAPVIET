@@ -1,7 +1,7 @@
 {
-  "version": "1.3.1",
+  "version": "1.3.2",
   "date": "2026-12-23",
-  "zipFile": "KQMAPVIET-v1.3.1-AutoCAD.zip",
+  "zipFile": "KQMAPVIET-v1.3.2-AutoCAD.zip",
   "downloadUrl": "",
-  "notes": "- Khoa cung kenh cap nhat chinh thuc TLU-NuNu/KQMAPVIET (1 cham tu dong kiem tra va cai dat)"
+  "notes": "- Khac phuc triet de xuat Block sang Google Earth: dung chuan 7 tham so BTNMT khop HH Maps toi tung milimet; phan ra Block/Dynamic Block/MInsertBlock trong RAM (xu ly chuan btr.Origin, Mirror, Scale, Attribute, Hatch, Solid, 3DFace, bo qua Wipeout & lop an, them goc nhin LookAt)"
 }
