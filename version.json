@@ -1,7 +1,7 @@
 {
-  "version": "1.6.2",
+  "version": "1.6.3",
   "date": "2026-12-23",
-  "zipFile": "KQMAPVIET-v1.6.2-AutoCAD.zip",
+  "zipFile": "KQMAPVIET-v1.6.3-AutoCAD.zip",
   "downloadUrl": "",
-  "notes": "[+] TÍNH NĂNG MỚI (v1.6.2):\n- Thêm đầy đủ Thanh công cụ biểu tượng (Toolbar 14 nút sắc nét) và Trình đơn KQMAPVIET tự động hiện ngay khi mở AutoCAD 2007 (kèm bộ 28 biểu tượng BMP trong suốt chuẩn Windows cho CAD 2007).\n- Tự động thêm đường dẫn biểu tượng vào Support File Search Path của AutoCAD 2007 để 14 biểu tượng luôn hiển thị sắc nét.\n\n[*] CẬP NHẬT / CẢI TIẾN:\n- Tự động nạp trình đơn & thanh công cụ trên AutoCAD 2007 qua sự kiện Idle an toàn 100% trên luồng chính (không còn lỗi sập e0434f4dh lúc khởi động).\n- Giữ trọn toàn bộ tính năng v1.6.1 cho cả AutoCAD 2007 & 2020–2024: Điểm đo cao độ chi tiết dày đặc, Tự động vẽ Nhà & Công trình, Khe suối & Đường đất chuẩn kỹ thuật, Bản đồ vệ tinh siêu mượt và Song ngữ Việt/Anh."
+  "notes": "[!] SỬA LỖI QUAN TRỌNG (v1.6.3):\n- Khắc phục triệt để lỗi ảnh vệ tinh đè lên che mất nét vẽ CAD (trên cả AutoCAD 2007 & 2020–2024): tự bật chế độ sắp xếp thứ tự vẽ SORTENTS=127, luôn đẩy ảnh nền xuống dưới cùng DrawOrder (MoveToBottom) sau mỗi lần Pan/Zoom cập nhật ảnh và gọi Regen để mọi nét vẽ CAD luôn nổi rõ 100% lên trên ảnh vệ tinh!\n- Khắc phục triệt để Thanh công cụ 14 biểu tượng (Toolbar) trên AutoCAD 2007: tự động nhận diện tệp menu cũ chưa có Toolbar để gỡ và nạp mới kqmapviet2007.mnu, tự bổ sung SupportPath chứa 28 biểu tượng BMP trong suốt và tự bật hiển thị Thanh công cụ KQMAPVIET ngay khi mở AutoCAD 2007!\n\n[*] GIỮ TRỌN TÍNH NĂNG:\n- Hỗ trợ hoàn chỉnh cả AutoCAD 2007 (32-bit) & AutoCAD 2020–2024 (64-bit), Điểm đo cao độ chi tiết dày đặc, Tự động vẽ Nhà & Công trình, Khe suối & Đường đất chuẩn kỹ thuật, Song ngữ Việt/Anh và Tự cập nhật 1 chạm."
 }
