@@ -1,7 +1,7 @@
 {
-  "version": "1.6.3",
+  "version": "1.6.4",
   "date": "2026-12-23",
-  "zipFile": "KQMAPVIET-v1.6.3-AutoCAD.zip",
+  "zipFile": "KQMAPVIET-v1.6.4-AutoCAD.zip",
   "downloadUrl": "",
-  "notes": "[!] SỬA LỖI QUAN TRỌNG (v1.6.3):\n- Khắc phục triệt để lỗi ảnh vệ tinh đè lên che mất nét vẽ CAD (trên cả AutoCAD 2007 & 2020–2024): tự bật chế độ sắp xếp thứ tự vẽ SORTENTS=127, luôn đẩy ảnh nền xuống dưới cùng DrawOrder (MoveToBottom) sau mỗi lần Pan/Zoom cập nhật ảnh và gọi Regen để mọi nét vẽ CAD luôn nổi rõ 100% lên trên ảnh vệ tinh!\n- Khắc phục triệt để Thanh công cụ 14 biểu tượng (Toolbar) trên AutoCAD 2007: tự động nhận diện tệp menu cũ chưa có Toolbar để gỡ và nạp mới kqmapviet2007.mnu, tự bổ sung SupportPath chứa 28 biểu tượng BMP trong suốt và tự bật hiển thị Thanh công cụ KQMAPVIET ngay khi mở AutoCAD 2007!\n\n[*] GIỮ TRỌN TÍNH NĂNG:\n- Hỗ trợ hoàn chỉnh cả AutoCAD 2007 (32-bit) & AutoCAD 2020–2024 (64-bit), Điểm đo cao độ chi tiết dày đặc, Tự động vẽ Nhà & Công trình, Khe suối & Đường đất chuẩn kỹ thuật, Song ngữ Việt/Anh và Tự cập nhật 1 chạm."
+  "notes": "[!] SỬA LỖI (v1.6.4):\n- Khắc phục triệt để lỗi dấu chấm hỏi (?) trên 14 nút Thanh công cụ (Toolbar) & Trình đơn AutoCAD 2007: tự động sao chép 28 tệp biểu tượng BMP vào thư mục Support gốc của AutoCAD 2007 (R17.0\\enu\\support) để 14 biểu tượng luôn hiển thị sắc nét 100%!\n- Sửa 2 chữ bị hiện dấu gạch dưới '_' trong trình đơn AutoCAD 2007.\n- Giữ trọn toàn bộ bản sửa lỗi ảnh vệ tinh đè lên nét CAD (SORTENTS=127 + MoveToBottom + Regen) và toàn bộ tính năng cho cả AutoCAD 2007 & 2020–2024."
 }
