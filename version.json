@@ -1,7 +1,7 @@
 {
-  "version": "1.6.5",
+  "version": "1.6.6",
   "date": "2026-12-23",
-  "zipFile": "KQMAPVIET-v1.6.5-AutoCAD.zip",
+  "zipFile": "KQMAPVIET-v1.6.6-AutoCAD.zip",
   "downloadUrl": "",
-  "notes": "[!] SỬA LỖI QUAN TRỌNG (v1.6.5):\n- Khóa chặt ảnh vệ tinh LUÔN NẰM DƯỚI CÙNG mọi nét vẽ CAD trên cả AutoCAD 2007 & 2020–2024: đặt ảnh ở cao độ Z=-0.5, bật SORTENTS=127 & DRAWORDERCTL=3, chạy Transaction riêng cho DrawOrder MoveToBottom và Regen ngay bên trong DocumentLock sau mỗi lần Pan/Zoom!\n- Giải quyết triệt để lỗi cập nhật khóa Registry LOADER của AutoCAD 2007 bị kẹt ở bản v1.6.1 cũ (từ bản v1.6.2+ đã sửa quyền ghi Registry hoàn hảo).\n- Giữ trọn Thanh công cụ 14 biểu tượng BMP sắc nét trên AutoCAD 2007, Điểm đo cao độ, Nhà cửa, Khe suối & Đường đất chuẩn kỹ thuật và Song ngữ Việt/Anh."
+  "notes": "[!] SỬA LỖI TRIỆT ĐỂ (v1.6.6):\n- Loại bỏ hoàn toàn thao tác gọi COM (MenuGroups.Load/Unload trong sự kiện Idle) lúc khởi động AutoCAD 2007 — khắc phục 100% lỗi sập FATAL ERROR e0434f4dh khi mở tệp DWG trên AutoCAD 2007!\n- Giữ nguyên tệp menu .cui đang dùng của AutoCAD 2007 khi cập nhật để AutoCAD 2007 tự nhớ vĩnh viễn Trình đơn + Thanh công cụ 14 biểu tượng (chỉ cần gõ KQMAP_MENU 1 lần duy nhất nếu chưa hiện).\n- Khóa chặt ảnh vệ tinh LUÔN NẰM DƯỚI CÙNG mọi nét vẽ CAD trên cả AutoCAD 2007 & 2020–2024 (Z=-0.5, SORTENTS=127, DRAWORDERCTL=3, Transaction MoveToBottom riêng + Regen trong DocumentLock).\n\n[*] GIỮ TRỌN TÍNH NĂNG:\n- Hỗ trợ hoàn chỉnh cả AutoCAD 2007 (32-bit) & AutoCAD 2020–2024 (64-bit), 14 biểu tượng BMP sắc nét, Điểm đo cao độ chi tiết, Nhà cửa, Khe suối & Đường đất chuẩn kỹ thuật và Song ngữ Việt/Anh."
 }
