@@ -1,7 +1,7 @@
 {
-  "version": "1.3.2",
+  "version": "1.4.0",
   "date": "2026-12-23",
-  "zipFile": "KQMAPVIET-v1.3.2-AutoCAD.zip",
+  "zipFile": "KQMAPVIET-v1.4.0-AutoCAD.zip",
   "downloadUrl": "",
-  "notes": "- Khac phuc triet de xuat Block sang Google Earth: dung chuan 7 tham so BTNMT khop HH Maps toi tung milimet; phan ra Block/Dynamic Block/MInsertBlock trong RAM (xu ly chuan btr.Origin, Mirror, Scale, Attribute, Hatch, Solid, 3DFace, bo qua Wipeout & lop an, them goc nhin LookAt)"
+  "notes": "[+] TÍNH NĂNG MỚI (v1.4.0):\n- Chọn trực tiếp Layer (lớp) có sẵn trong bản vẽ cho Đường đồng mức con, Đường cái, Nhãn cao độ, Sông/Suối và Đường xá (hoặc gõ tên Layer mới).\n- Tích chọn vẽ thêm Sông, Suối theo kiểu bản đồ địa hình kỹ thuật (mũi tên chỉ hướng dòng chảy xuôi dốc + tên sông/suối) từ dữ liệu bản đồ thực tế kết hợp tự động phân tích Khe suối tụ thủy từ DEM (chuẩn vùng núi!).\n- Tích chọn vẽ thêm Đường xá giao thông kiểu kỹ thuật (Quốc lộ/Tỉnh lộ/Đường xã vẽ đường đôi 2 mép + tim nét đứt + tên tuyến; Đường đất/mòn vẽ nét đứt màu nâu), tất cả cắt khít theo biên đa giác.\n- Tùy chỉnh 4 mức Chất lượng ảnh vệ tinh (Siêu nhanh / Nhanh mượt / Chuẩn nét / Siêu nét) và chỉnh Độ làm mờ ảnh nền (Fade 0–75%) giúp nổi bật nét vẽ CAD.\n\n[*] CẬP NHẬT / CẢI TIẾN:\n- Tối ưu vượt trội tốc độ Pan / Zoom bản đồ nền vệ tinh: tái sử dụng ảnh Raster tại chỗ (< 8ms, hết nhấp nháy), bộ nhớ đệm mảnh ảnh trong RAM, vùng tải trước rộng 2.2x, 10 luồng tải song song và tự hủy khung cũ khi lăn chuột Zoom liên tục.\n- Bảo vệ an toàn tuyệt đối khi chọn Layer có sẵn (như lớp 0): chỉ xóa đối tượng cũ do KQMAPVIET tạo, không bao giờ xóa nhầm nét vẽ gốc của bản vẽ.\n\n[!] SỬA LỖI (FIX):\n- Giữ trọn toàn bộ bản sửa xuất Block chuẩn 7 tham số Bộ TN&MT khớp HH Maps tới 0,01 mm và khóa cứng kênh cập nhật 1 chạm TLU-NuNu/KQMAPVIET."
 }
