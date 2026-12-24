@@ -1,7 +1,7 @@
 {
-  "version": "1.9.8",
+  "version": "1.9.9",
   "date": "2026-12-24",
-  "zipFile": "KQMAPVIET-v1.9.8-AutoCAD.zip",
+  "zipFile": "KQMAPVIET-v1.9.9-AutoCAD.zip",
   "downloadUrl": "",
-  "notes": "- SỬA TRIỆT ĐỂ LỖI eNoDatabase KHI TẠO ĐỊA HÌNH 3D (KQMAP_3D):\n  + Trên AutoCAD 2020-2024, gán SubDMesh.Layer trước khi AppendEntity vào bản vẽ gây lỗi eNoDatabase — đã chuyển toàn bộ thao tác gán Layer, MaterialId, pháp tuyến và UV ảnh vệ tinh sang SAU KHI đã thêm SubDMesh/Material vào cơ sở dữ liệu bản vẽ!\n  + Chuẩn hóa lệnh kích hoạt _.VSCURRENT _Realistic và _.3DORBIT xuống dòng riêng biệt để AutoCAD tự chuyển sang chế độ xoay 3D mượt mà ngay sau khi dựng xong khối địa hình.\n- BAO GỒM TOÀN BỘ NÂNG CẤP v1.9.6:\n  + Địa hình 3D phủ ảnh vệ tinh sáng rõ xoay 360° giống Google Earth + nút/lệnh KQMAP_2D quay về 2D nhanh, Sông 2 bờ mượt bám đúng bề rộng thực tế, Ao/Hồ PL kín, Suối 1 nét đáy thung lũng, Nhà PL kín đầy đủ, Đồng mức 5 cấp Thô-Mượt, Điểm đo lẫn lộn không chồng chữ, Xóa/cập nhật theo từng vùng chọn."
+  "notes": "- SỬA TRIỆT ĐỂ LỖI MÀN HÌNH XÁM TRẮNG KHI CHUYỂN SANG GÓC NHÌN 3D (KQMAP_3D):\n  + Nguyên nhân: đặt trực tiếp PerspectiveEnabled = true qua ViewTableRecord ở tọa độ VN-2000 lớn làm camera bị văng ra xa hàng tỷ mét (chỉ thấy nền trời xám).\n  + Đã sửa: dựng góc nhìn nghiêng 3D chuẩn song song trước -> chuyển chế độ Realistic -> tự động Zoom trọn khối đồi núi 3D (_.ZOOM _E) -> bật phối cảnh gốc của AutoCAD (_.PERSPECTIVE 1) -> kích hoạt sẵn xoay 3DORBIT để hiển thị ngay giữa màn hình và xoay mượt như Google Earth!\n- BAO GỒM TOÀN BỘ NÂNG CẤP v1.9.8:\n  + Sửa triệt để lỗi eNoDatabase khi tạo SubDMesh 3D, nút/lệnh KQMAP_2D quay về 2D, Sông 2 bờ mượt, Ao/Hồ PL kín, Suối 1 nét đáy thung lũng, Nhà PL kín đầy đủ, Đồng mức 5 cấp Thô-Mượt, Điểm đo lẫn lộn không chồng chữ và Xóa/cập nhật theo từng vùng chọn."
 }
