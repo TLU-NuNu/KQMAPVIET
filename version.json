@@ -1,7 +1,7 @@
 {
-  "version": "1.9.7",
+  "version": "1.9.8",
   "date": "2026-12-24",
-  "zipFile": "KQMAPVIET-v1.9.7-AutoCAD.zip",
+  "zipFile": "KQMAPVIET-v1.9.8-AutoCAD.zip",
   "downloadUrl": "",
-  "notes": "- SỬA NHANH LỖI eNoDatabase KHI TẠO ĐỊA HÌNH 3D (KQMAP_3D):\n  + Chuyển thứ tự gắn vật liệu (MaterialId), pháp tuyến và tọa độ UV ảnh vệ tinh (VertexTextureArray) sang SAU KHI đã thêm lưới SubDMesh / PolygonMesh vào cơ sở dữ liệu bản vẽ (AppendEntity) — khắc phục 100% lỗi eNoDatabase trên cả AutoCAD 2007 và AutoCAD 2020-2024!\n- BAO GỒM TOÀN BỘ NÂNG CẤP v1.9.6:\n  + Địa hình 3D phủ ảnh vệ tinh sáng rõ xoay 360° giống Google Earth (mặc định toàn khung nhìn hiện tại, Z x1.5, Phối cảnh Perspective + Realistic + tự kích hoạt 3DORBIT) và nút/lệnh KQMAP_2D quay về 2D nhanh.\n  + Sông 2 bờ mượt bám đúng bề rộng thực tế, Ao/Hồ PL kín, Suối 1 nét đáy thung lũng, Nhà PL kín đầy đủ, Đồng mức 5 cấp Thô-Mượt, Điểm đo lẫn lộn không chồng chữ, Xóa/cập nhật theo từng vùng chọn."
+  "notes": "- SỬA TRIỆT ĐỂ LỖI eNoDatabase KHI TẠO ĐỊA HÌNH 3D (KQMAP_3D):\n  + Trên AutoCAD 2020-2024, gán SubDMesh.Layer trước khi AppendEntity vào bản vẽ gây lỗi eNoDatabase — đã chuyển toàn bộ thao tác gán Layer, MaterialId, pháp tuyến và UV ảnh vệ tinh sang SAU KHI đã thêm SubDMesh/Material vào cơ sở dữ liệu bản vẽ!\n  + Chuẩn hóa lệnh kích hoạt _.VSCURRENT _Realistic và _.3DORBIT xuống dòng riêng biệt để AutoCAD tự chuyển sang chế độ xoay 3D mượt mà ngay sau khi dựng xong khối địa hình.\n- BAO GỒM TOÀN BỘ NÂNG CẤP v1.9.6:\n  + Địa hình 3D phủ ảnh vệ tinh sáng rõ xoay 360° giống Google Earth + nút/lệnh KQMAP_2D quay về 2D nhanh, Sông 2 bờ mượt bám đúng bề rộng thực tế, Ao/Hồ PL kín, Suối 1 nét đáy thung lũng, Nhà PL kín đầy đủ, Đồng mức 5 cấp Thô-Mượt, Điểm đo lẫn lộn không chồng chữ, Xóa/cập nhật theo từng vùng chọn."
 }
